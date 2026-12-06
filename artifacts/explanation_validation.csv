@@ -1,0 +1,3 @@
+model,claims,pct_same_direction,median_ratio,pct_ratio_0p5_to_1p5
+lightgbm,168,0.98,1.04,0.86
+seasonal_naive,81,1.0,1.0,1.0

@@ -1,0 +1,1 @@
+{"window_days": null, "lags": [24, 48, 168, 336], "num_leaves": 63, "learning_rate": 0.1, "target": "raw", "weather_mode": "none"}
